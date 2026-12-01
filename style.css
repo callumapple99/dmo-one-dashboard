@@ -100,6 +100,16 @@ footer {
     margin-bottom: 2em;
 }
 
+.temporary-contents-page {
+    margin-left: 5%;
+}
+
+
+
+
+
+
+
 /* Larger screens: above 1400px */
 @media screen and (max-width: 400px) {
     .container-full-page iframe {
